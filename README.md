@@ -1,6 +1,6 @@
 # SAG-GNN: Semantic-Aware Guided GNN for Descriptor-Free 2D-3D Matching
 
-**Authors:** Shihua Zhang, Tianhao Xu, Zizhuo Li, Qing Ma, Jiayi Ma
+Shihua Zhang, Tianhao Xu, Zizhuo Li, Qing Ma, Jiayi Ma
 
 ## Overview
 
